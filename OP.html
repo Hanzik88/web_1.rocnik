@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link href="style.css" rel="stylesheet" />
+    <title>Osobní profil</title>
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <nav class="navbar navbar-expand-lg back">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="index.html">Lukáš Hanzelka</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="OP.html">Osobní profil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="projekty.html">Projekty</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-5">
+      <h1 class="text-center mb-4">Osobní profil</h1>
+
+      <div class="row align-items-start">
+        <div class="col-md-3 text-center">
+          <img
+            src="img/ja_2.jpg"
+            class="img-fluid rounded-circle mb-3"
+            alt="Profilová fotka"
+            style="max-width: 150px"
+          />
+          <p><strong>Jméno a příjmení:</strong> Lukáš Hanzelka</p>
+          <p>
+            <strong>Věk:</strong> <span id="vek" style="font-weight: 0"></span>
+          </p>
+        </div>
+
+        <div class="col-md-9">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <p>
+                Jmenuji se Lukáš a jsem student VŠB – Technické univerzity
+                Ostrava. Studuji technický obor, který mě baví nejen kvůli
+                logickému myšlení, ale i kvůli praktickému využití v reálném
+                světě.
+              </p>
+              <p>
+                Ve volném čase se rád hýbu – sport je pro mě způsob, jak si
+                vyčistit hlavu a udržet se v kondici. Nejvíce mě baví basketbal,
+                který hraju aktivně. Mám rád týmovou spolupráci, rychlé
+                rozhodování a dynamiku hry. Sport mě naučil disciplíně,
+                vytrvalosti a schopnosti překonávat překážky.
+              </p>
+              <p>
+                Kromě sportu rád cestuji. Poznávání nových míst, kultur a lidí
+                mi rozšiřuje obzory a inspiruje mě. Ať už jde o výlet do hor,
+                městskou architekturu nebo obyčejné toulání se neznámými
+                uličkami, vždy si z cest odnáším něco nového.
+              </p>
+              <p>
+                Jsem člověk, který se rád učí nové věci, posouvá se dál a hledá
+                rovnováhu mezi studiem, pohybem a osobním rozvojem. Baví mě
+                výzvy, ať už ve škole, na hřišti nebo na cestách.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <section class="container my-5">
+        <h2 class="text-center mb-4">Životopis</h2>
+
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h4>Osobní údaje</h4>
+            <p><strong>Jméno a příjmení:</strong> Lukáš Hanzelka</p>
+            <p><strong>Bydliště:</strong> Dlouhá 798/19, 741 01 Nový Jičín</p>
+            <p><strong>Tel.:</strong> +420 607 500 083</p>
+            <p><strong>E-mail:</strong> lukashanzelka09@gmail.com</p>
+            <p><strong>Datum narození:</strong> 24. 9. 2005</p>
+            <p>
+              <strong>Věk:</strong>
+              <span id="vek2" style="font-weight: 0"></span>
+            </p>
+            <p><strong>Pohlaví:</strong> muž</p>
+            <p><strong>Státní příslušnost:</strong> česká</p>
+            <p><strong>Rodinný stav:</strong> svobodný</p>
+
+            <h4 class="mt-4">Vzdělání</h4>
+            <ul>
+              <li>ZŠ Jubilejní Nový Jičín (2012–2021)</li>
+              <li>
+                SŠ Mendelova Nový Jičín (2021–2025), obor Informační technologie
+              </li>
+            </ul>
+
+            <h4 class="mt-4">Dovednosti</h4>
+            <ul>
+              <li>Základy anglického jazyka</li>
+              <li>Základy ruského jazyka</li>
+              <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+            </ul>
+
+            <h4 class="mt-4">Pracovní zkušenosti</h4>
+            <ul>
+              <li>Technická podpora BC Nový Jičín (obsluha časomíry)</li>
+            </ul>
+
+            <h4 class="mt-4">Zájmy</h4>
+            <p>Sport, kultura, cestování</p>
+
+            <h4 class="mt-4">Vlastnosti</h4>
+            <p>
+              Spolehlivý, milý, přátelský, pracovitý, samostatný. Rád se učím
+              novým věcem. Komunikativní a dochvilný.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-light text-center py-3 mt-auto">
+      <p class="mb-0">&copy; 2025 Lukáš Hanzelka | VSB-TUO</p>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="age.js"></script>
+  </body>
+</html>
